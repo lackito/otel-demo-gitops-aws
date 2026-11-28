@@ -11,6 +11,11 @@ prometheus:
 
 grafana:
   enabled: true
+  resources:
+    requests:
+      memory: 512Mi
+    limits:
+      memory: 768Mi
 
 opensearch:
   enabled: false
